@@ -11,26 +11,33 @@
     <main class="container legal">
       <header><a class="brand" href="index.html">MYINFOREMOVER</a></header>
       <p class="eyebrow">PRIVACY POLICY</p>
-      <h1>Your identity data stays yours.</h1>
-      <p class="notice">Last updated: November 28, 2026</p>
+      <h1>Your identity data stays on your iPhone.</h1>
+      <p class="notice">Last updated: December 19, 2026</p>
 
-      <h2>1. Information You Provide</h2>
-      <p>To scan public data-broker websites on your behalf, MyInfoRemover only requires your full name. You may optionally provide your city and state, age, email address, phone number, or previous addresses to improve match accuracy and prepare opt-out requests.</p>
+      <h2>1. 100% On-Device — No Central Server</h2>
+      <p>MyInfoRemover operates entirely on your iPhone. We do not host a backend server or operate a central user database containing your personal information, scan history, or removal records.</p>
+      <p>When you run a scan or open an opt-out link, your iPhone connects directly over HTTPS only to the public websites you choose to scan or contact.</p>
 
-      <h2>2. Encrypted Identity Vault &amp; Minimum Disclosure</h2>
+      <h2>2. Information You Provide</h2>
+      <p>To scan public data-broker websites on your behalf, MyInfoRemover only requires your full name. You may optionally provide your city and state, age, email address, phone number, or previous names and addresses to improve match accuracy and prepare opt-out requests.</p>
+
+      <h2>3. Encrypted Identity Vault &amp; Minimum Disclosure</h2>
       <ul>
-        <li>Your profile attributes are stored encrypted in your Identity Vault.</li>
-        <li>MyInfoRemover enforces Minimum Necessary Disclosure: each source only receives the minimum fields required for that lookup (for example, name and optional city/state for a scan; email only when you explicitly approve a removal request that requires email confirmation).</li>
-        <li>You can view a complete audit log of which field types were disclosed to each source in the app’s Privacy Controls tab.</li>
+        <li>When you choose to remember your details, your profile attributes are encrypted on-device inside your Identity Vault using Apple Keychain and AES-256-GCM encryption (with iOS file protection). If you leave "Remember my information" off, your input fields remain strictly in memory for the current scan.</li>
+        <li>MyInfoRemover enforces Minimum Necessary Disclosure: each website receives only the minimum fields required for that lookup (for example, name and optional city/state for a scan; email only when you explicitly approve an opt-out request that requires email confirmation).</li>
+        <li>You can view a complete local log of which field types were disclosed to each source in the app’s Settings tab under External Disclosure Audit Log.</li>
       </ul>
 
-      <h2>3. No Sale of Personal Data</h2>
-      <p>We do not sell, rent, or trade your personal information, and we do not send your data to paid third-party data-broker APIs.</p>
+      <h2>4. No Paid Third-Party APIs, No Trackers, No Resale</h2>
+      <p>We do not sell, rent, or trade your personal information. We do not include advertising trackers, do not use external AI services for matching, and do not send your data to paid third-party search or data-broker removal APIs.</p>
 
-      <h2>4. Account Deletion</h2>
-      <p>You can permanently delete your account and purge your Identity Vault, findings, removal history, and audit logs at any time from Privacy Controls inside the app.</p>
+      <h2>5. Subscriptions &amp; Free Scan Limit</h2>
+      <p>Subscriptions are processed directly by Apple via StoreKit 2. To enforce the 3 free successful scan sessions across reinstalls, an anonymous scan count is stored solely inside your device’s Apple Keychain.</p>
 
-      <h2>5. Contact</h2>
+      <h2>6. Data &amp; Account Deletion</h2>
+      <p>You can delete individual saved fields or permanently purge your Identity Vault, encryption key, findings, removal history, reminders, and local audit logs at any time from Settings inside the app.</p>
+
+      <h2>7. Contact</h2>
       <p>Questions about privacy? Email <a href="mailto:MonarchDevelopmentSupport@gmail.com">MonarchDevelopmentSupport@gmail.com</a>.</p>
     </main>
     <footer class="container">
